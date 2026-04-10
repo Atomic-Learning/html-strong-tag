@@ -1,5 +1,5 @@
 {
-    "title": "HTML: The <strong> Tag",
+    "title": "HTML: The strong Tag",
     "slug": "html-strong-tag",
     "description": "An introduction to the <strong> tag in HTML, describing how it modifies text so it is bold.",
     "authors": [
@@ -8,7 +8,7 @@
     "tags": [
         "html"
     ],
-    "duration": 2,
+    "duration": 1,
     "prerequisites": [
         "html-tags"
     ],
