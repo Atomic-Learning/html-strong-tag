@@ -1,22 +1,17 @@
 {
-    "title": "",
-    "slug": "",
-    "description": "",
+    "title": "HTML: The <strong> Tag",
+    "slug": "html-strong-tag",
+    "description": "An introduction to the <strong> tag in HTML, describing how it modifies text so it is bold.",
     "authors": [
-        "",
-        ""
+        "chris-cooling"
     ],
     "tags": [
-        "",
-        ""
+        "html"
     ],
-    "duration": 0,
+    "duration": 2,
     "prerequisites": [
-        "",
-        ""
+        "html-tags"
     ],
     "related": [
-        "",
-        ""
     ]
 }
